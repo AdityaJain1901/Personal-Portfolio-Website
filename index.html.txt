@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aditya Jain | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            AJ<span>.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+
+        <p class="intro-label">FIRST YEAR COMPUTER SCIENCE STUDENT</p>
+
+        <h1>
+            Hi, I'm <span>Aditya Jain.</span>
+        </h1>
+
+        <h2>Learning. Building. Improving.</h2>
+
+        <p class="hero-description">
+            A Computer Science undergraduate exploring programming,
+            problem solving, data structures and software development.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn primary-btn">
+                Explore My Projects
+            </a>
+
+            <a href="#contact" class="btn secondary-btn">
+                Contact Me
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <div class="section-heading">
+            <p>INTRODUCTION</p>
+            <h2>About Me</h2>
+        </div>
+
+        <div class="about-card">
+
+            <p>
+                I am a first-year Computer Science and Engineering
+                student at Motilal Nehru National Institute of
+                Technology Allahabad.
+            </p>
+
+            <p>
+                I have been learning programming through C, Java
+                and Python, while exploring web development using
+                HTML and CSS.
+            </p>
+
+            <p>
+                Currently, I am focusing on strengthening my
+                programming fundamentals, learning data structures
+                and algorithms, and building projects to apply
+                what I learn.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+
+        <div class="section-heading">
+            <p>ACADEMIC BACKGROUND</p>
+            <h2>Education</h2>
+        </div>
+
+        <div class="education-card">
+
+            <div class="timeline-dot"></div>
+
+            <h3>Motilal Nehru National Institute
+                of Technology Allahabad</h3>
+
+            <p class="degree">
+                Bachelor of Technology — Computer Science and Engineering
+            </p>
+
+            <p class="date">
+                2026 – 2030
+            </p>
+
+            <p>
+                Currently pursuing undergraduate studies
+                in Computer Science and Engineering.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+
+        <div class="section-heading">
+            <p>WHAT I KNOW</p>
+            <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Languages</h3>
+                <p>C · Java · Python</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Web Development</h3>
+                <p>HTML · CSS</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Core Concepts</h3>
+                <p>Programming · OOP Basics</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Problem Solving</h3>
+                <p>Basic DSA · Arrays · Searching · Sorting</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <div class="section-heading">
+            <p>MY WORK</p>
+            <h2>Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+
+                <div class="project-number">01</div>
+
+                <h3>Student Record Management System</h3>
+
+                <p>
+                    A Java console application for adding,
+                    displaying, searching, updating and
+                    deleting student records.
+                </p>
+
+                <div class="project-tags">
+                    <span>Java</span>
+                    <span>OOP</span>
+                    <span>ArrayList</span>
+                </div>
+
+                <a href="YOUR_JAVA_REPOSITORY_LINK"
+                   target="_blank"
+                   class="project-link">
+                    View Project ↗
+                </a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-number">02</div>
+
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    A responsive personal website showcasing
+                    my education, skills, projects and
+                    programming journey.
+                </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Web Design</span>
+                </div>
+
+                <a href="YOUR_PORTFOLIO_REPOSITORY_LINK"
+                   target="_blank"
+                   class="project-link">
+                    View Project ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+
+        <div class="section-heading">
+            <p>GET IN TOUCH</p>
+            <h2>Contact</h2>
+        </div>
+
+        <p>
+            I'm currently learning, building projects and
+            exploring opportunities to improve my skills.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="mailto:YOUR_EMAIL_ADDRESS">
+                Email
+            </a>
+
+            <a href="YOUR_GITHUB_PROFILE_LINK" target="_blank">
+                GitHub
+            </a>
+
+            <a href="YOUR_LINKEDIN_PROFILE_LINK" target="_blank">
+                LinkedIn
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Designed and built by Aditya Jain.
+        </p>
+
+        <p class="footer-small">
+            © 2026 Aditya Jain
+        </p>
+
+    </footer>
+
+</body>
+</html>
